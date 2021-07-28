@@ -2,7 +2,7 @@
 First download and save the bash script in a safe location! (For Example, your Documents folder)
 
 1. Open a terminal in the desired location.
-2. `wget -O SafeUrl.sh https://raw.githubusercontent.com/Isaac-Duarte/ShortUrl/master/url-shortener.bash`
+2. `wget -O SafeUrl.sh https://raw.githubusercontent.com/Isaac-Duarte/ShortUrl/master/shorturl.sh`
 3. `chmod +x SafeUrl.sh`
 4. Open Automator and create a 'Quick Action'
 ![](https://i.imgur.com/9W1jAzn.png)
